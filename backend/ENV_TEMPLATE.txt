@@ -1,0 +1,13 @@
+PORT=5000
+MONGODB_URI=your_mongodb_atlas_connection_string_here
+JWT_SECRET=your_jwt_secret_key_here_min_32_characters
+
+# Roboflow Workflow API (Already configured!)
+ROBOFLOW_API_KEY=xEV8Rsd1HyUyd6dUsq4k
+ROBOFLOW_WORKFLOW_URL=https://serverless.roboflow.com/arnav-nvjtj/workflows/detect-and-classify-2
+
+# Gemini API (Already configured!)
+GEMINI_API_KEY=AIzaSyABAWLXt9HU_bY3z7o4LtQgAql8F0dLpxo
+
+
+

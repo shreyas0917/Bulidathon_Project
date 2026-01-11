@@ -1,0 +1,17 @@
+{
+  "name": "cow-ai-platform",
+  "version": "1.0.0",
+  "description": "AI-powered Cow Breed Identification & Disease Detection Platform",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": ["ai", "cow", "disease-detection", "hackathon"],
+  "author": "",
+  "license": "MIT"
+}
+
+
+

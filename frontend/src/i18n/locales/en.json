@@ -1,0 +1,142 @@
+{
+  "nav": {
+    "home": "Home",
+    "scan": "Scan",
+    "history": "History",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "AI-Powered Cow Health Platform",
+    "subtitle": "Identify breeds, detect diseases, and get expert advice instantly",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "scan": {
+    "title": "Upload Cow Image",
+    "subtitle": "Upload an image to identify breed and detect diseases",
+    "upload": "Upload Image",
+    "analyzing": "Analyzing...",
+    "breed": "Breed",
+    "confidence": "Confidence",
+    "disease": "Disease Status",
+    "healthy": "Healthy",
+    "risk": "Risk Level",
+    "uploadFirst": "Please upload an image first",
+    "analysisComplete": "Analysis complete!",
+    "analysisFailed": "Analysis failed",
+    "invalidFile": "Please upload an image file"
+  },
+  "breed": {
+    "title": "Breed Information",
+    "nativeRegion": "Native Region",
+    "milkYield": "Milk Yield",
+    "susceptibility": "Disease Susceptibility"
+  },
+  "disease": {
+    "fmd": "Foot & Mouth Disease",
+    "lsd": "Lumpy Skin Disease",
+    "healthy": "Healthy",
+    "symptoms": "Symptoms",
+    "severity": "Severity",
+    "contagious": "Contagious Risk",
+    "prevention": "Prevention Tips",
+    "preventionTip1": "Regular health checkups",
+    "preventionTip2": "Proper nutrition and hydration",
+    "preventionTip3": "Clean and hygienic environment",
+    "preventionTip4": "Vaccination schedule"
+  },
+  "risk": {
+    "low": "Low Risk",
+    "medium": "Medium Risk",
+    "high": "High Risk"
+  },
+  "chatbot": {
+    "title": "AI Assistant",
+    "placeholder": "Ask about treatment, prevention, or care...",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "suggestions": "Quick Questions",
+    "howToCure": "How to cure?",
+    "whatMedicine": "What medicine?",
+    "whatToFeed": "What to feed?",
+    "isolation": "Isolation guidance",
+    "welcome": "Hello! I can help you with information about cow breeds, diseases, treatment, and prevention. How can I assist you today?",
+    "error": "Failed to get response",
+    "errorMessage": "Sorry, I encountered an error. Please try again."
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "history": {
+    "title": "Scan History",
+    "noHistory": "No scan history yet",
+    "date": "Date",
+    "breed": "Breed",
+    "disease": "Disease",
+    "view": "View Details",
+    "loadFailed": "Failed to load history"
+  },
+  "common": {
+    "analysisResults": "Analysis Results",
+    "analyzedCow": "Analyzed cow",
+    "keyFeatures": "Key Features",
+    "howItWorks": "How It Works",
+    "whyChoose": "Why Choose Our Platform?",
+    "readyToStart": "Ready to Get Started?",
+    "joinFarmers": "Join farmers across the country who are using AI to improve cattle health",
+    "uploadImage": "Upload Image",
+    "dragDrop": "Click to upload or drag and drop",
+    "imageFormat": "PNG, JPG, GIF up to 10MB",
+    "removeImage": "Remove Image",
+    "unknown": "Unknown",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "features": {
+    "breedIdentification": "Breed Identification",
+    "breedDescription": "AI-powered breed recognition with detailed information about native regions, milk yield, and disease susceptibility",
+    "diseaseDetection": "Disease Detection",
+    "diseaseDescription": "Detect Foot & Mouth Disease (FMD) and Lumpy Skin Disease (LSD) with high accuracy",
+    "aiAssistant": "AI Assistant",
+    "aiDescription": "Get expert advice on treatment, prevention, and care in multiple languages"
+  },
+  "steps": {
+    "step1": "Upload Image",
+    "step1Desc": "Take or upload a clear photo of your cow",
+    "step2": "AI Analysis",
+    "step2Desc": "Our AI identifies breed and detects diseases",
+    "step3": "Get Results",
+    "step3Desc": "View detailed breed info and disease status",
+    "step4": "AI Advice",
+    "step4Desc": "Chat with AI assistant for treatment guidance"
+  },
+  "benefits": {
+    "instantResults": "Instant Results",
+    "instantDesc": "Get analysis results in seconds, not days",
+    "multiLanguage": "Multi-Language",
+    "multiLanguageDesc": "Available in English, Hindi, and Marathi",
+    "mobileFriendly": "Mobile Friendly",
+    "mobileDesc": "Works perfectly on phones and tablets",
+    "secure": "Secure & Private",
+    "secureDesc": "Your data is encrypted and secure",
+    "historyTracking": "History Tracking",
+    "historyDesc": "Save and track all your scans",
+    "accurateDetection": "Accurate Detection",
+    "accurateDesc": "Powered by advanced AI models"
+  },
+  "features": {
+    "discover": "Discover how AI technology is revolutionizing cattle health management"
+  }
+}
+
